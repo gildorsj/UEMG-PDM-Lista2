@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="32dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Menu da Loja"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="32dp" />
+
+    <Button
+        android:id="@+id/btnCadastrarMercadoria"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="1 - Cadastrar Mercadoria"
+        android:layout_marginBottom="12dp" />
+
+    <Button
+        android:id="@+id/btnCadastrarServico"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="2 - Cadastrar Serviço"
+        android:layout_marginBottom="12dp" />
+
+    <Button
+        android:id="@+id/btnBuscarMercadoria"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="3 - Buscar Mercadoria"
+        android:layout_marginBottom="12dp" />
+
+    <Button
+        android:id="@+id/btnBuscarServico"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="4 - Buscar Serviço"
+        android:layout_marginBottom="12dp" />
+
+    <Button
+        android:id="@+id/btnSair"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="5 - Sair"
+        android:backgroundTint="#F44336" />
+
+</LinearLayout>

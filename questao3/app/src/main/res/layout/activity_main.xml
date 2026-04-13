@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="32dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Menu de Mídias"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="32dp" />
+
+    <Button
+        android:id="@+id/btnCadastrar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="1 - Cadastrar uma mídia"
+        android:layout_marginBottom="12dp" />
+
+    <Button
+        android:id="@+id/btnListar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="2 - Listar todas as mídias"
+        android:layout_marginBottom="12dp" />
+
+    <Button
+        android:id="@+id/btnBuscar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="3 - Buscar mídia por título"
+        android:layout_marginBottom="12dp" />
+
+    <Button
+        android:id="@+id/btnReproduzir"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="4 - Reproduzir uma mídia"
+        android:layout_marginBottom="12dp" />
+
+    <Button
+        android:id="@+id/btnSair"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="5 - Sair"
+        android:backgroundTint="#F44336" />
+
+</LinearLayout>
